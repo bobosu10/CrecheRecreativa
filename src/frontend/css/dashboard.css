@@ -1,0 +1,1140 @@
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Bangers&family=Chango&family=Luckiest+Guy&family=Mystery+Quest&family=Oswald:wght@200..700&family=PT+Sans+Narrow:wght@400;700&display=swap');
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.bangers-regular {
+    font-family: "Bangers", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+#header{
+    display: flex;
+    width: auto;
+    height: 7.5rem;
+    background-color: #DC143C;
+    align-items: center;
+    justify-content: center;
+    font-family: "Luckiest Guy", cursive;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 30px;
+    box-shadow: 0px 10px 26px rgba(0, 0, 0, 0.45);
+    position: relative;
+    z-index: 20;
+
+
+
+}
+
+#logo{
+    position: absolute;
+    left: 2rem;
+    top: 50%;
+    transform: translateY(-50%);
+    height: 90px;
+    width: auto;
+}
+
+#dashboard-menu{
+    display: flex;
+    list-style: none;
+    gap: 80px;
+}
+
+#dashboard-menu a {
+    text-decoration: none;
+    color: rgba(255, 255, 255, 0.856);
+    display: inline-block; /* Garante que o efeito de scale funcione perfeitamente em links */
+    transition: transform 0.3s ease, color 0.3s ease; /* Cria uma animação suave de 0.3 segundos */
+}
+
+#dashboard-menu a:hover {
+    color: rgb(0, 0, 0);
+    transform: scale(1.1); /* Aumenta o tamanho do elemento em 10% */
+}
+
+.dashboard-nav{
+    display: flex;
+    align-items: center;
+}
+
+#hero-banner {
+    position: relative;
+    width: 100%;
+    height: 600px; /* Altura do banner principal */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#banner-video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Garante que o vídeo não fica esticado/espalmado */
+    z-index: 1;
+}
+
+/* Película semi-transparente para ajudar na leitura do texto branco */
+.video-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.3); /* Escurece o vídeo em 30% */
+    z-index: 2;
+}
+
+/* -------------------------------------------
+   TEXTO E LOGOTIPO CENTRAL (Estilo Dogtopia)
+------------------------------------------- */
+.banner-title {
+    position: relative;
+    z-index: 3;
+    color: #ffffff;
+    font-size: 65px; 
+    font-family: "Mystery Quest", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    text-transform: lowercase; /* Mantém em letras minúsculas */
+    display: flex;
+    align-items: center;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.6);
+    margin-bottom: 420px;
+}
+
+
+
+.content #book-visit {
+    background-color: #ffffff;
+    box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.4);
+    
+    height: 600px;
+    width: 500px;
+    
+    display: flex;
+    flex-direction: column;
+    
+    /* Posicionamento crucial para imitar a Dogtopia */
+    position: absolute;
+    z-index: 10;
+    right: 10%; /* Empurra o card para o lado direito (a 10% da margem) */
+    bottom: -140px; /* Este valor negativo faz o card descer e sair da área do vídeo */
+}
+
+/* Espaço em branco debaixo do vídeo para acomodar a parte do card que vazou */
+.white-space-below {
+    height: 150px; 
+    width: 100%;
+    background-color: #ffffff;
+}
+
+#cover {
+    width: 100%;
+    height: 150px; 
+    overflow: hidden;
+}
+
+#cover img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.card-body {
+    display: flex;
+    flex-direction: column;
+    padding: 24px;
+    gap: 35px;
+    margin-left: 25px;
+    margin-right: 25px;
+}
+
+.card-title {
+    text-decoration: none;
+    font-family: 'Oswald', sans-serif;
+    font-size: 40px;
+    font-weight: 700;
+    color: #4A5568;
+    line-height: 1.1;
+    margin-bottom: 0;
+    transition: color 0.2s ease; 
+}
+
+.card-title:hover {
+    color: #DC143C; 
+}
+
+.card-address {
+    font-family: Arial, sans-serif;
+    font-size: 27px;
+    color: #4A5568;
+    line-height: 1.4;
+    margin-bottom: 15px;
+}
+
+
+.card-phone {
+    text-decoration: none; 
+    font-family: 'Oswald', sans-serif;
+    font-size: 28px;
+    font-weight: 700;
+    color: #dd3506;
+    margin-bottom: 0;
+}
+
+.card-phone:hover {
+    text-decoration: underline; 
+}
+
+.card-btn {
+    margin-top: 20px;
+    text-decoration: none;
+    background-color: #FFC914;
+    color: #ffffff;
+    text-align: center;
+    padding: 14px;
+    font-family: 'Oswald', sans-serif;
+    font-size: 30px;
+}
+
+/* -------------------------------------------
+   QUEM SOMOS
+------------------------------------------- */
+#quem-somos {
+    scroll-margin-top: 40px;
+    width: 100%;
+    padding: 30px 10% 120px;
+    background-color: #ffffff;
+}
+
+.about-intro-row {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    max-width: 1100px;
+    margin: 0 auto 70px;
+}
+
+.about-intro {
+    flex: 1 1 55%;
+    text-align: left;
+}
+
+.about-intro .about-lead {
+    text-align: left;
+}
+
+.intro-image {
+    flex: 1 1 40%;
+}
+
+.intro-image img {
+    display: block;
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    object-position: top;
+    box-shadow: 0px 20px 44px rgba(0, 0, 0, 0.4);
+}
+
+.intro-image-caption {
+    margin-top: 12px;
+    font-family: 'Oswald', sans-serif;
+    font-size: 14px;
+    font-style: italic;
+    color: #4A5568;
+    text-align: center;
+}
+
+@media (max-width: 900px) {
+    .about-intro-row {
+        flex-direction: column;
+        gap: 25px;
+        text-align: center;
+    }
+
+    .about-intro {
+        text-align: center;
+    }
+
+    .about-intro .about-lead {
+        text-align: center;
+    }
+}
+
+.about-eyebrow {
+    font-family: 'Oswald', sans-serif;
+    font-weight: 700;
+    font-size: 18px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: #FFC914;
+    margin-bottom: 10px;
+}
+
+.about-title {
+    font-family: 'Oswald', sans-serif;
+    font-weight: 700;
+    font-size: 48px;
+    color: #DC143C;
+    margin-bottom: 25px;
+}
+
+.about-lead {
+    font-family: Arial, sans-serif;
+    font-size: 20px;
+    line-height: 1.6;
+    color: #4A5568;
+}
+
+.about-row {
+    display: flex;
+    align-items: center;
+    gap: 70px;
+    max-width: 1100px;
+    margin: 0 auto 90px;
+}
+
+.about-row.reverse {
+    flex-direction: row-reverse;
+}
+
+.about-row:last-child {
+    margin-bottom: 0;
+}
+
+.about-image {
+    flex: 1 1 40%;
+    position: relative;
+    box-shadow: 0px 20px 44px rgba(0, 0, 0, 0.4);
+    overflow: hidden;
+}
+
+.about-image img {
+    display: block;
+    width: 100%;
+    height: 340px;
+    object-fit: cover;
+}
+
+.about-text {
+    flex: 1 1 60%;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.about-text h3 {
+    font-family: 'Oswald', sans-serif;
+    font-weight: 700;
+    font-size: 30px;
+    color: #4A5568;
+    line-height: 1.2;
+}
+
+.about-text p {
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    line-height: 1.6;
+    color: #4A5568;
+}
+
+.about-btn {
+    align-self: flex-start;
+    margin-top: 10px;
+    text-decoration: none;
+    background-color: #dd3506;
+    color: #ffffff;
+    text-align: center;
+    padding: 14px 32px;
+    font-family: 'Oswald', sans-serif;
+    font-weight: 700;
+    font-size: 20px;
+    transition: background-color 0.2s ease;
+}
+
+.about-btn:hover {
+    background-color: #b32a04;
+}
+
+@media (max-width: 900px) {
+    .about-row,
+    .about-row.reverse {
+        flex-direction: column;
+        gap: 25px;
+        margin-bottom: 60px;
+    }
+
+    .about-title {
+        font-size: 38px;
+    }
+
+    #quem-somos {
+        padding: 30px 6% 90px;
+    }
+}
+
+/* -------------------------------------------
+   "AMOR SEM LIMITES" — TEXTO VAZANDO DA IMAGEM
+------------------------------------------- */
+.about-image-group {
+    flex: 1 1 40%;
+    position: relative;
+}
+
+.about-image-group .about-image {
+    width: 100%;
+}
+
+.image-caption {
+    position: absolute;
+    left: 24px;
+    bottom: -38px;
+    z-index: 5;
+    display: flex;
+    flex-direction: column;
+    background: transparent;
+    pointer-events: none;
+}
+
+.caption-script {
+    font-family: "Mystery Quest", system-ui;
+    font-size: 32px;
+    color: #FFC914;
+    line-height: 1.1;
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.9), 0 0 3px rgba(255, 255, 255, 0.9);
+}
+
+.caption-bold {
+    font-family: 'Oswald', sans-serif;
+    font-weight: 700;
+    font-size: 19px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #4A5568;
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.9), 0 0 3px rgba(255, 255, 255, 0.9);
+}
+
+.about-row.caption-row {
+    margin-bottom: 130px;
+}
+
+/* -------------------------------------------
+   CARTÃO "FALE COM A GENTE" SOBRE A IMAGEM
+------------------------------------------- */
+.about-visual {
+    flex: 1 1 40%;
+    position: relative;
+}
+
+.about-visual .about-image {
+    width: 100%;
+}
+
+.about-card {
+    position: absolute;
+    right: -24px;
+    bottom: -46px;
+    width: 78%;
+    background-color: #ffffff;
+    padding: 26px 24px 24px;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0px 8px 22px rgba(0, 0, 0, 0.16);
+    transition: box-shadow 0.25s ease;
+    z-index: 5;
+}
+
+.about-card:hover {
+    box-shadow: 0px 18px 38px rgba(0, 0, 0, 0.3);
+}
+
+.about-card-icon {
+    position: absolute;
+    top: -22px;
+    left: -22px;
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    background-color: #FFC914;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    box-shadow: 0px 6px 14px rgba(0, 0, 0, 0.22);
+}
+
+.about-card h4 {
+    font-family: 'Oswald', sans-serif;
+    font-weight: 700;
+    font-size: 22px;
+    color: #4A5568;
+    margin-bottom: 8px;
+}
+
+.about-card p {
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.5;
+    color: #4A5568;
+    margin-bottom: 16px;
+}
+
+.about-card .about-btn {
+    align-self: flex-start;
+    margin-top: 0;
+    padding: 12px 26px;
+    font-size: 17px;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.18);
+    transition: box-shadow 0.25s ease, background-color 0.2s ease;
+}
+
+.about-card .about-btn:hover {
+    box-shadow: 0px 12px 26px rgba(0, 0, 0, 0.32);
+    background-color: #b32a04;
+}
+
+.card-row {
+    margin-bottom: 140px;
+}
+
+@media (max-width: 900px) {
+    .about-card {
+        position: static;
+        margin-top: -30px;
+        margin-left: 24px;
+        margin-right: 24px;
+        width: auto;
+    }
+
+    .about-card-icon {
+        top: -22px;
+        left: 20px;
+    }
+
+    .card-row {
+        margin-bottom: 60px;
+    }
+
+    .about-row.caption-row {
+        margin-bottom: 60px;
+    }
+
+    .image-caption {
+        position: static;
+        margin-top: 14px;
+    }
+}
+
+/* -------------------------------------------
+   GALERIA "NOSSO DIA A DIA" (embutida na linha)
+------------------------------------------- */
+.gallery-wrap-inline {
+    flex: 1 1 40%;
+    position: relative;
+}
+
+.gallery-frame {
+    position: absolute;
+    top: 20px;
+    left: -20px;
+    width: 100%;
+    height: 100%;
+    border: 4px solid #FFC914;
+    z-index: 0;
+}
+
+.gallery-viewport {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    height: 340px;
+    overflow: hidden;
+    box-shadow: 0px 16px 36px rgba(0, 0, 0, 0.32);
+}
+
+.gallery-slide {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0;
+    transition: opacity 0.45s ease;
+}
+
+.gallery-slide.active {
+    opacity: 1;
+}
+
+.gallery-arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: none;
+    background-color: #ffffff;
+    color: #4A5568;
+    font-size: 15px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0px 6px 16px rgba(0, 0, 0, 0.28);
+    transition: box-shadow 0.2s ease, transform 0.2s ease;
+    z-index: 2;
+}
+
+.gallery-arrow:hover {
+    box-shadow: 0px 10px 22px rgba(0, 0, 0, 0.38);
+    transform: translateY(-50%) scale(1.08);
+}
+
+.gallery-prev {
+    left: 12px;
+}
+
+.gallery-next {
+    right: 12px;
+}
+
+.gallery-counter {
+    text-align: center;
+    margin-top: 16px;
+    font-family: 'Oswald', sans-serif;
+    font-weight: 700;
+    font-size: 16px;
+    color: #4A5568;
+}
+
+@media (max-width: 900px) {
+    .gallery-viewport {
+        height: 280px;
+    }
+
+    .gallery-frame {
+        top: 14px;
+        left: -14px;
+    }
+}
+
+/* -------------------------------------------
+   SERVIÇOS (FAIXA AMARELA)
+------------------------------------------- */
+#servicos {
+    width: 100%;
+    background-color: #FFC914;
+    padding: 80px 10% 70px;
+}
+
+.servicos-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.servicos-eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 30px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #4A5568;
+    margin-bottom: 18px;
+}
+
+.paw-emoji {
+    font-size: 42px;
+    line-height: 1;
+}
+
+.servicos-top {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    justify-content: space-between;
+    margin-bottom: 50px;
+}
+
+.servicos-title {
+    flex: 1 1 420px;
+    font-size: 46px;
+    line-height: 1.2;
+    letter-spacing: 1px;
+    color: #ffffff;
+    text-shadow: 1px 2px 4px rgba(0, 0, 0, 0.15);
+}
+
+.servicos-desc {
+    flex: 1 1 320px;
+    font-size: 24px;
+    line-height: 1.5;
+    color: #4A5568;
+    align-self: center;
+}
+
+.servicos-cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    margin-bottom: 45px;
+}
+
+.servico-card {
+    flex: 1 1 200px;
+    background-color: #ffffff;
+    padding: 28px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 14px;
+    box-shadow: 0px 14px 30px rgba(0, 0, 0, 0.22);
+}
+
+.servico-icon {
+    width: 72px;
+    height: 72px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.servico-icon img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.servico-card h3 {
+    font-family: 'Oswald', sans-serif;
+    font-weight: 700;
+    font-size: 19px;
+    color: #4A5568;
+}
+
+.servico-btn {
+    text-decoration: none;
+    background-color: #4A5568;
+    color: #ffffff;
+    font-family: 'Oswald', sans-serif;
+    font-weight: 700;
+    font-size: 13px;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    padding: 8px 18px;
+    transition: background-color 0.2s ease;
+}
+
+.servico-btn:hover {
+    background-color: #DC143C;
+}
+
+.servicos-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    background-color: #DC143C;
+    color: #ffffff;
+    font-family: 'Oswald', sans-serif;
+    font-weight: 700;
+    font-size: 18px;
+    padding: 16px 34px;
+    border-radius: 40px;
+    box-shadow: 0px 12px 26px rgba(0, 0, 0, 0.28);
+    transition: box-shadow 0.25s ease, transform 0.2s ease;
+}
+
+.servicos-cta:hover {
+    box-shadow: 0px 18px 34px rgba(0, 0, 0, 0.35);
+    transform: translateY(-2px);
+}
+
+.cta-icon {
+    width: 24px;
+    height: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.cta-icon img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+@media (max-width: 700px) {
+    #servicos {
+        padding: 60px 6% 50px;
+    }
+
+    .servicos-title {
+        font-size: 34px;
+    }
+
+    .servicos-desc {
+        font-size: 20px;
+    }
+}
+
+/* -------------------------------------------
+   NOSSO ESPAÇO (FILHOTE VAZANDO DA FAIXA AMARELA)
+------------------------------------------- */
+#nosso-espaco {
+    width: 100%;
+    background-color: #ffffff;
+    padding: 0 10% 110px;
+}
+
+.espaco-row {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+}
+
+.espaco-frame {
+    flex: 0 0 380px;
+    margin-top: -170px;
+}
+
+.espaco-dog {
+    width: 100%;
+    display: block;
+    filter: drop-shadow(0px 18px 26px rgba(0, 0, 0, 0.35));
+}
+
+@media (max-width: 900px) {
+    .espaco-frame {
+        flex-basis: 260px;
+        margin-top: -110px;
+    }
+
+    .espaco-frame {
+        margin-top: -110px;
+        max-width: 260px;
+    }
+}
+
+/* -------------------------------------------
+   RODAPÉ
+------------------------------------------- */
+#site-footer {
+    width: 100%;
+    background-color: #4A5568;
+    padding: 60px 10% 25px;
+}
+
+.footer-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    padding-bottom: 30px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.footer-brand {
+    flex: 1 1 320px;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.footer-logo {
+    height: 64px;
+    width: auto;
+}
+
+.footer-tagline {
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    line-height: 1.5;
+    color: rgba(255, 255, 255, 0.85);
+    max-width: 260px;
+}
+
+.footer-info {
+    flex: 1 1 260px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.85);
+}
+
+.footer-info a {
+    color: #FFC914;
+    text-decoration: none;
+    font-family: 'Oswald', sans-serif;
+    font-weight: 700;
+}
+
+.footer-info a:hover {
+    text-decoration: underline;
+}
+
+.footer-social {
+    display: flex;
+    gap: 16px;
+}
+
+.footer-social img {
+    width: 34px;
+    height: 34px;
+    display: block;
+    transition: transform 0.2s ease;
+}
+
+.footer-social a:hover img {
+    transform: translateY(-3px);
+}
+
+.footer-copy {
+    text-align: center;
+    margin-top: 22px;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.6);
+}
+
+@media (max-width: 700px) {
+    #site-footer {
+        padding: 45px 8% 20px;
+    }
+
+    .footer-inner {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer-brand {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+/* -------------------------------------------
+   PÁGINA AGILITY
+------------------------------------------- */
+#agility-hero {
+    position: relative;
+    width: 100%;
+    height: 480px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)), url('../assests/agility/agility-04.jpg');
+    background-size: cover;
+    background-position: center 30%;
+}
+
+.agility-hero-text {
+    text-align: center;
+    color: #ffffff;
+    z-index: 2;
+}
+
+.agility-hero-text h1 {
+    font-family: "Mystery Quest", system-ui;
+    font-size: 70px;
+    font-weight: 400;
+    text-transform: lowercase;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.6);
+}
+
+.agility-hero-text p {
+    font-family: 'Oswald', sans-serif;
+    font-size: 20px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-top: 10px;
+}
+
+#agility-historia,
+#agility-beneficios {
+    width: 100%;
+    background-color: #ffffff;
+    padding: 90px 10%;
+}
+
+#agility-beneficios {
+    background-color: #faf8f3;
+}
+
+.agility-row {
+    display: flex;
+    align-items: center;
+    gap: 70px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.agility-row.reverse {
+    flex-direction: row-reverse;
+}
+
+.agility-row .about-image {
+    flex: 1 1 40%;
+}
+
+.agility-row .about-text {
+    flex: 1 1 60%;
+}
+
+@media (max-width: 900px) {
+    .agility-row {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .agility-hero-text h1 {
+        font-size: 46px;
+    }
+}
+
+/* Diretrizes */
+#agility-diretrizes {
+    width: 100%;
+    background-color: #FFC914;
+    padding: 90px 10%;
+}
+
+.diretrizes-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.diretrizes-cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 26px;
+    margin-top: 45px;
+}
+
+.diretriz-card {
+    flex: 1 1 280px;
+    background-color: #ffffff;
+    padding: 32px 26px;
+    box-shadow: 0px 16px 34px rgba(0, 0, 0, 0.22);
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.diretriz-number {
+    font-family: 'Oswald', sans-serif;
+    font-weight: 700;
+    font-size: 36px;
+    color: #DC143C;
+}
+
+.diretriz-card h3 {
+    font-family: 'Oswald', sans-serif;
+    font-weight: 700;
+    font-size: 22px;
+    color: #4A5568;
+}
+
+.diretriz-card p {
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.6;
+    color: #4A5568;
+}
+
+/* Galeria em grade */
+#agility-galeria {
+    width: 100%;
+    background-color: #ffffff;
+    padding: 90px 10%;
+}
+
+.agility-grid {
+    max-width: 1200px;
+    margin: 45px auto 0;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.agility-grid-item {
+    overflow: hidden;
+    box-shadow: 0px 14px 28px rgba(0, 0, 0, 0.28);
+}
+
+.agility-grid-item img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.35s ease;
+}
+
+.agility-grid-item:hover img {
+    transform: scale(1.08);
+}
+
+.agility-grid-item.wide {
+    grid-column: span 2;
+}
+
+@media (max-width: 900px) {
+    .agility-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .agility-grid-item.wide {
+        grid-column: span 2;
+    }
+
+    .agility-grid-item img {
+        height: 160px;
+    }
+}
+
+/* CTA final */
+#agility-cta {
+    width: 100%;
+    background-color: #DC143C;
+    padding: 70px 10%;
+    text-align: center;
+}
+
+#agility-cta h2 {
+    font-family: 'Oswald', sans-serif;
+    font-weight: 700;
+    font-size: 32px;
+    color: #ffffff;
+    margin-bottom: 18px;
+}
+
+#agility-cta p {
+    font-family: Arial, sans-serif;
+    font-size: 17px;
+    color: rgba(255, 255, 255, 0.9);
+    max-width: 560px;
+    margin: 0 auto 28px;
+}
