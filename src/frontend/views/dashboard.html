@@ -8,6 +8,10 @@
     <link rel="stylesheet" href="../css/dashboard.css">
 </head>
 <body>
+    <div id="page-loader">
+        <img id="loader-logo" src="../assests/LogoCrecheRecreativa.png" alt="A carregar...">
+    </div>
+
     <div id="header">
         <a href="dashboard.html"><img id="logo" src="../assests/LogoCrecheRecreativa.png" alt="Crecre logo"></a>
 
@@ -63,7 +67,7 @@
                     </p>
                 </div>
                 <div class="intro-image">
-                    <img src="../assests/ch.jpg" alt="Henrique conduzindo o cão Zorro na competição Américas y Caribe 2015">
+                    <img class="zoomable-img" src="../assests/ch.jpg" alt="Henrique conduzindo o cão Zorro na competição Américas y Caribe 2015">
                     <p class="intro-image-caption">Henrique e o Zorro na Copa Américas y Caribe, 2015</p>
                 </div>
             </div>
@@ -71,7 +75,7 @@
             <div class="about-row caption-row">
                 <div class="about-image-group">
                     <div class="about-image">
-                        <img src="../assests/homepageimg3.jpg" alt="Equipe de Agility Recreativo com os cães">
+                        <img class="zoomable-img" src="../assests/homepageimg3.jpg" alt="Equipe de Agility Recreativo com os cães">
                     </div>
                     <div class="image-caption">
                         <span class="caption-script">amor sem limites</span>
@@ -97,7 +101,7 @@
 
             <div class="about-row reverse">
                 <div class="about-image">
-                    <img src="../assests/homepageimg4.png" alt="Cão treinando agility entre os bastões">
+                    <img class="zoomable-img" src="../assests/homepageimg4.png" alt="Cão treinando agility entre os bastões">
                 </div>
                 <div class="about-text">
                     <h3>Os primeiros passos no adestramento</h3>
@@ -120,10 +124,10 @@
                 <div class="gallery-wrap-inline">
                     <div class="gallery-frame"></div>
                     <div class="gallery-viewport">
-                        <img class="gallery-slide active" src="../assests/homepageimg2.jpg" alt="Cães premiados em competição de agility">
-                        <img class="gallery-slide" src="../assests/homepageimg5.jpg" alt="Pastor alemão brincando na creche">
-                        <img class="gallery-slide" src="../assests/homepageimg6.jpg" alt="Cão correndo entre os bastões de agility">
-                        <img class="gallery-slide" src="../assests/homepageimg7.jpg" alt="Golden retriever no quintal da Creche Recreativa">
+                        <img class="gallery-slide zoomable-img active" src="../assests/homepageimg2.jpg" alt="Cães premiados em competição de agility">
+                        <img class="gallery-slide zoomable-img" src="../assests/homepageimg5.jpg" alt="Pastor alemão brincando na creche">
+                        <img class="gallery-slide zoomable-img" src="../assests/homepageimg6.jpg" alt="Cão correndo entre os bastões de agility">
+                        <img class="gallery-slide zoomable-img" src="../assests/homepageimg7.jpg" alt="Golden retriever no quintal da Creche Recreativa">
                         <button type="button" class="gallery-arrow gallery-prev" aria-label="Foto anterior">&#10094;</button>
                         <button type="button" class="gallery-arrow gallery-next" aria-label="Próxima foto">&#10095;</button>
                     </div>
@@ -143,7 +147,7 @@
             <div class="about-row reverse card-row">
                 <div class="about-visual">
                     <div class="about-image">
-                        <img src="../assests/homepageimg1.jpg" alt="Cão se refrescando na piscina da creche">
+                        <img class="zoomable-img" src="../assests/homepageimg1.jpg" alt="Cão se refrescando na piscina da creche">
                     </div>
                     <div class="about-card">
                         <div class="about-card-icon">🐾</div>
@@ -223,7 +227,7 @@
         <section id="nosso-espaco">
             <div class="espaco-row">
                 <div class="espaco-frame">
-                    <img src="../assests/goldenPuppy.png" alt="Filhote de golden retriever sentado" class="espaco-dog">
+                    <img src="../assests/goldenPuppy.png" alt="Filhote de golden retriever sentado" class="espaco-dog zoomable-img">
                 </div>
             </div>
         </section>
@@ -292,5 +296,12 @@
         }
     </script>
 
+    <div id="lightbox-overlay">
+        <button type="button" id="lightbox-close" aria-label="Fechar imagem em destaque">&times;</button>
+        <img src="" alt="" id="lightbox-image">
+    </div>
+
+    <script src="../js/lightbox.js"></script>
+    <script src="../js/page-loader.js"></script>
 </body>
 </html>
