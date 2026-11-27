@@ -1,0 +1,13 @@
+# Sistema e editores
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Dependências e logs
+node_modules/
+*.log
+
+# Arquivos locais não versionados
+src/frontend/assests/agility/DANFE.pdf

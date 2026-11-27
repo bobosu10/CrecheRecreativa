@@ -1002,6 +1002,26 @@ html{
     text-decoration: underline;
 }
 
+.footer-hours {
+    flex: 1 1 220px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.85);
+}
+
+.footer-hours h4 {
+    font-family: 'Oswald', sans-serif;
+    font-weight: 700;
+    font-size: 15px;
+    color: #FFC914;
+    margin-bottom: 4px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
 .footer-social {
     display: flex;
     gap: 16px;
@@ -1151,34 +1171,61 @@ html{
 }
 
 .diretriz-card {
+    position: relative;
+    isolation: isolate;
     flex: 1 1 280px;
-    background-color: #ffffff;
+    overflow: hidden;
+    background-size: cover;
+    background-position: center;
     padding: 32px 26px;
     box-shadow: 0px 16px 34px rgba(0, 0, 0, 0.22);
     display: flex;
     flex-direction: column;
     gap: 14px;
+    border-radius: 12px;
+}
+
+.diretriz-card::before {
+    content: "";
+    position: absolute;
+    inset: -8px;
+    background-image: inherit;
+    background-size: cover;
+    background-position: center;
+    filter: blur(4px) brightness(0.55);
+    z-index: -2;
+}
+
+.diretriz-card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.15);
+    z-index: -1;
 }
 
 .diretriz-number {
     font-family: 'Oswald', sans-serif;
     font-weight: 700;
     font-size: 36px;
-    color: #DC143C;
+    color: #FFC914;
+    text-shadow: 0px 2px 6px rgba(0, 0, 0, 0.4);
 }
 
 .diretriz-card h3 {
     font-family: 'Oswald', sans-serif;
     font-weight: 700;
     font-size: 22px;
-    color: #4A5568;
+    color: #ffffff;
+    text-shadow: 0px 2px 6px rgba(0, 0, 0, 0.4);
 }
 
 .diretriz-card p {
     font-family: Arial, sans-serif;
     font-size: 15px;
     line-height: 1.6;
-    color: #4A5568;
+    color: #ffffff;
+    text-shadow: 0px 1px 4px rgba(0, 0, 0, 0.45);
 }
 
 /* Galeria em grade */
@@ -1198,6 +1245,7 @@ html{
 
 .agility-grid-item {
     overflow: hidden;
+    border-radius: 10px;
     box-shadow: 0px 14px 28px rgba(0, 0, 0, 0.28);
 }
 
@@ -1213,23 +1261,30 @@ html{
     transform: scale(1.08);
 }
 
-.agility-grid-item.wide {
-    grid-column: span 2;
-}
-
 @media (max-width: 900px) {
     .agility-grid {
         grid-template-columns: repeat(2, 1fr);
-    }
-
-    .agility-grid-item.wide {
-        grid-column: span 2;
     }
 
     .agility-grid-item img {
         height: 160px;
     }
 }
+
+/* Efeito de entrada em cascata na galeria do agility */
+.agility-grid .reveal:nth-child(1) { transition-delay: 0.02s; }
+.agility-grid .reveal:nth-child(2) { transition-delay: 0.06s; }
+.agility-grid .reveal:nth-child(3) { transition-delay: 0.1s; }
+.agility-grid .reveal:nth-child(4) { transition-delay: 0.14s; }
+.agility-grid .reveal:nth-child(5) { transition-delay: 0.18s; }
+.agility-grid .reveal:nth-child(6) { transition-delay: 0.22s; }
+.agility-grid .reveal:nth-child(7) { transition-delay: 0.26s; }
+.agility-grid .reveal:nth-child(8) { transition-delay: 0.3s; }
+.agility-grid .reveal:nth-child(9) { transition-delay: 0.34s; }
+.agility-grid .reveal:nth-child(10) { transition-delay: 0.38s; }
+.agility-grid .reveal:nth-child(11) { transition-delay: 0.42s; }
+.agility-grid .reveal:nth-child(12) { transition-delay: 0.46s; }
+.agility-grid .reveal:nth-child(13) { transition-delay: 0.5s; }
 
 /* CTA final */
 #agility-cta {
@@ -1254,3 +1309,235 @@ html{
     max-width: 560px;
     margin: 0 auto 28px;
 }
+/* -------------------------------------------
+   ANIMAÇÕES AO ROLAR A PÁGINA (SCROLL REVEAL)
+------------------------------------------- */
+.reveal {
+    opacity: 0;
+    transform: translateY(32px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.reveal.is-visible {
+    opacity: 1;
+    transform: none;
+}
+
+.reveal-zoom {
+    opacity: 0;
+    transform: scale(0.9);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.reveal-zoom.is-visible {
+    opacity: 1;
+    transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .reveal, .reveal-zoom {
+        opacity: 1 !important;
+        transform: none !important;
+        transition: none !important;
+    }
+}
+
+/* Bordas arredondadas para fotos de destaque (não usadas em todas as imagens) */
+.rounded-img {
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+.rounded-img img {
+    border-radius: 16px;
+}
+
+/* Tamanho padrão para as animações Lottie usadas como "mascotes" */
+.eyebrow-lottie {
+    width: 34px;
+    height: 34px;
+    display: inline-block;
+    vertical-align: middle;
+}
+
+/* -------------------------------------------
+   SEÇÃO DAYCARE
+------------------------------------------- */
+#daycare {
+    width: 100%;
+    background-color: #FDF6E8;
+    padding: 90px 10%;
+    scroll-margin-top: 40px;
+}
+
+.daycare-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.daycare-intro {
+    max-width: 720px;
+    margin: 0 auto 50px;
+    text-align: center;
+}
+
+.daycare-intro .about-eyebrow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.daycare-columns {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    margin-bottom: 55px;
+}
+
+.daycare-requisitos,
+.daycare-experiencia {
+    flex: 1 1 340px;
+    background-color: #ffffff;
+    border-radius: 16px;
+    padding: 34px 30px;
+    box-shadow: 0px 16px 34px rgba(0, 0, 0, 0.08);
+}
+
+.daycare-requisitos h3,
+.daycare-experiencia h3 {
+    font-family: 'Oswald', sans-serif;
+    font-weight: 700;
+    font-size: 22px;
+    color: #DC143C;
+    margin-bottom: 18px;
+}
+
+.daycare-checklist {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.daycare-checklist li {
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.5;
+    color: #4A5568;
+    padding-left: 30px;
+    position: relative;
+}
+
+.daycare-checklist li::before {
+    content: "🐾";
+    position: absolute;
+    left: 0;
+    top: 0;
+    font-size: 15px;
+}
+
+.daycare-experiencia p {
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.7;
+    color: #4A5568;
+    margin-bottom: 18px;
+}
+
+.daycare-lottie-wrap {
+    display: flex;
+    justify-content: center;
+}
+
+.daycare-highlights {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+    margin-bottom: 55px;
+}
+
+.highlight-badge {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background-color: #ffffff;
+    border: 2px solid #FFC914;
+    border-radius: 999px;
+    padding: 12px 22px;
+    font-family: 'Oswald', sans-serif;
+    font-weight: 700;
+    font-size: 14px;
+    color: #4A5568;
+}
+
+.highlight-badge span {
+    color: #DC143C;
+    font-size: 16px;
+}
+
+/* Galeria em mosaico com tamanhos variados */
+.daycare-gallery {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-auto-rows: 130px;
+    grid-auto-flow: dense;
+    gap: 14px;
+}
+
+.daycare-gallery .gallery-tile {
+    overflow: hidden;
+    border-radius: 14px;
+    box-shadow: 0px 14px 26px rgba(0, 0, 0, 0.18);
+}
+
+.daycare-gallery .gallery-tile img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.35s ease;
+}
+
+.daycare-gallery .gallery-tile:hover img {
+    transform: scale(1.06);
+}
+
+.tile-xl { grid-column: span 2; grid-row: span 2; }
+.tile-lg { grid-column: span 2; grid-row: span 1; }
+.tile-md { grid-column: span 1; grid-row: span 2; }
+.tile-sm { grid-column: span 1; grid-row: span 1; }
+
+.daycare-gallery .reveal-zoom:nth-child(1) { transition-delay: 0.02s; }
+.daycare-gallery .reveal-zoom:nth-child(2) { transition-delay: 0.08s; }
+.daycare-gallery .reveal-zoom:nth-child(3) { transition-delay: 0.14s; }
+.daycare-gallery .reveal-zoom:nth-child(4) { transition-delay: 0.2s; }
+.daycare-gallery .reveal-zoom:nth-child(5) { transition-delay: 0.26s; }
+.daycare-gallery .reveal-zoom:nth-child(6) { transition-delay: 0.32s; }
+.daycare-gallery .reveal-zoom:nth-child(7) { transition-delay: 0.38s; }
+.daycare-gallery .reveal-zoom:nth-child(8) { transition-delay: 0.44s; }
+.daycare-gallery .reveal-zoom:nth-child(9) { transition-delay: 0.5s; }
+.daycare-gallery .reveal-zoom:nth-child(10) { transition-delay: 0.56s; }
+
+@media (max-width: 900px) {
+    .daycare-gallery {
+        grid-template-columns: repeat(2, 1fr);
+        grid-auto-rows: 150px;
+    }
+
+    .tile-xl, .tile-lg { grid-column: span 2; }
+    .tile-md, .tile-sm { grid-column: span 1; }
+}
+
+@media (max-width: 700px) {
+    #daycare {
+        padding: 70px 6%;
+    }
+}
+
+/* Escalonamento suave para os cards de serviços */
+.servicos-cards .reveal:nth-child(1) { transition-delay: 0.02s; }
+.servicos-cards .reveal:nth-child(2) { transition-delay: 0.1s; }
+.servicos-cards .reveal:nth-child(3) { transition-delay: 0.18s; }
+.servicos-cards .reveal:nth-child(4) { transition-delay: 0.26s; }
